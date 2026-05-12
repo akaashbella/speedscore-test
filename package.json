@@ -6,7 +6,9 @@
   "type": "module",
   "scripts": {
     "start": "serve -s . -l 3000",
-    "test": "npm start & npx playwright test"
+    "test": "npm start & npx playwright test",
+    "test:ui": "playwright test --ui",
+    "test:headed": "playwright test --headed"
   },
   "repository": {
     "type": "git",
